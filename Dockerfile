@@ -1,5 +1,5 @@
 FROM mwader/static-ffmpeg:9.1 AS ffmpeg
-FROM node:24.22.3-alpine
+FROM node:24.23.0-alpine
 WORKDIR /app
 COPY --from=ffmpeg /ffmpeg /usr/local/bin
 COPY --from=ffmpeg /ffprobe /usr/local/bin
